@@ -4,7 +4,7 @@ Tags: woocommerce, wishlist, wishlists, save for later, ecommerce
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 1.1.1
+Stable tag: 1.1.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -93,6 +93,10 @@ The admin app is built with pnpm and Vite:
 
 == Changelog ==
 
+= 1.1.2 =
+* Tested up to WordPress 7.2.
+* The admin screens now use the copy of React that ships with WordPress instead of bundling their own, which makes the plugin smaller and clears a Plugin Check warning.
+
 = 1.1.1 =
 * Fix: cleared the WordPress 6.7+ "translation loading triggered too early" notice by deferring settings-dependent hook setup to the init action.
 
@@ -111,6 +115,9 @@ The admin app is built with pnpm and Vite:
 * Initial release.
 
 == Upgrade Notice ==
+
+= 1.1.2 =
+Tested with WordPress 7.2. The admin now uses the React bundled with WordPress.
 
 = 1.1.1 =
 Fixes a WordPress 6.7+ debug notice about translations loading too early. Recommended for all users.
