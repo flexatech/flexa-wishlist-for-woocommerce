@@ -63,7 +63,8 @@ final class SettingsController extends BaseRestController {
 
 		do_action( 'flexa_wishlist/settings/updated', $new, $old );
 
-		return $this->success( [ 'settings' => $new ], __( 'Settings saved.', 'flexa-wishlist-for-woocommerce' ) );
+		// Read back, so a default text comes back in the admin's language.
+		return $this->success( [ 'settings' => Settings::all() ], __( 'Settings saved.', 'flexa-wishlist-for-woocommerce' ) );
 	}
 
 	public function reset( WP_REST_Request $request ): WP_REST_Response {

@@ -125,7 +125,9 @@ final class WishlistService {
 			return null;
 		}
 
-		$name = (string) Settings::get( 'general', 'default_list_name' );
+		// Saved as stored: a name left at its default stays in English, and is
+		// shown in the site language (Wishlist::from_row()).
+		$name = (string) Settings::stored( 'general', 'default_list_name' );
 		return $this->lists->default_for_owner( $owner, true, $name );
 	}
 

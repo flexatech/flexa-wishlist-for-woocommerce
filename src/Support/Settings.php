@@ -42,7 +42,8 @@ final class Settings {
 					'enabled'           => true,
 					'guest_wishlists'   => true,
 					'retention_days'    => 30,
-					'default_list_name' => __( 'Favorites', 'flexa-wishlist-for-woocommerce' ),
+					// Stored in English; all() shows it translated (default_texts()).
+					'default_list_name' => 'Favorites',
 					'page_id'           => 0,
 				],
 				'appearance' => [
@@ -56,8 +57,8 @@ final class Settings {
 				'button'     => [
 					'position_loop'   => 'on_image',
 					'position_single' => 'after_add_to_cart',
-					'label_add'       => __( 'Add to Wishlist', 'flexa-wishlist-for-woocommerce' ),
-					'label_added'     => __( 'In Wishlist', 'flexa-wishlist-for-woocommerce' ),
+					'label_add'       => 'Add to Wishlist',
+					'label_added'     => 'In Wishlist',
 				],
 				'page'       => [
 					'layout'      => 'grid',
@@ -98,7 +99,80 @@ final class Settings {
 			$stored = [];
 		}
 
-		return self::coerce( $stored );
+		return self::localized( self::coerce( $stored ) );
+	}
+
+	/**
+	 * A stored value as saved, with a default text still in English rather
+	 * than translated. For what gets written elsewhere, such as the name a new
+	 * default list is saved under.
+	 */
+	public static function stored( string $group, string $key ): mixed {
+		$all = self::for_storage( self::all() );
+
+		return is_array( $all[ $group ] ?? null ) ? ( $all[ $group ][ $key ] ?? null ) : null;
+	}
+
+	/**
+	 * The full settings as they are saved: a text equal to its translated
+	 * default goes back to the English default, so a text the merchant never
+	 * changed keeps following the site language.
+	 *
+	 * @param array<string, mixed> $settings
+	 * @return array<string, mixed>
+	 */
+	public static function for_storage( array $settings ): array {
+		foreach ( self::default_texts() as $group => $texts ) {
+			foreach ( $texts as $key => [ $english, $translated ] ) {
+				if ( isset( $settings[ $group ][ $key ] ) && $settings[ $group ][ $key ] === $translated ) {
+					$settings[ $group ][ $key ] = $english;
+				}
+			}
+		}
+
+		return $settings;
+	}
+
+	/**
+	 * A text still at its English default shows in the site language.
+	 *
+	 * @param array<string, mixed> $settings
+	 * @return array<string, mixed>
+	 */
+	private static function localized( array $settings ): array {
+		foreach ( self::default_texts() as $group => $texts ) {
+			foreach ( $texts as $key => [ $english, $translated ] ) {
+				if ( isset( $settings[ $group ][ $key ] ) && $settings[ $group ][ $key ] === $english ) {
+					$settings[ $group ][ $key ] = $translated;
+				}
+			}
+		}
+
+		return $settings;
+	}
+
+	/**
+	 * The texts that follow the site language while left at their default:
+	 * group => key => [ English default, its translation ]. Keep the English
+	 * identical to defaults().
+	 *
+	 * @return array<string, array<string, array{0:string,1:string}>>
+	 */
+	private static function default_texts(): array {
+		// Before init, gettext would load the text domain too early.
+		if ( ! did_action( 'init' ) ) {
+			return [];
+		}
+
+		return [
+			'general' => [
+				'default_list_name' => [ 'Favorites', __( 'Favorites', 'flexa-wishlist-for-woocommerce' ) ],
+			],
+			'button'  => [
+				'label_add'   => [ 'Add to Wishlist', __( 'Add to Wishlist', 'flexa-wishlist-for-woocommerce' ) ],
+				'label_added' => [ 'In Wishlist', __( 'In Wishlist', 'flexa-wishlist-for-woocommerce' ) ],
+			],
+		];
 	}
 
 	/**
@@ -140,7 +214,7 @@ final class Settings {
 			$current[ $group ] = self::sanitize_group( (string) $group, $values, $current[ $group ] );
 		}
 
-		return $current;
+		return self::for_storage( $current );
 	}
 
 	/**

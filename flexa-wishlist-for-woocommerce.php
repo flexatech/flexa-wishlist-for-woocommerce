@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Flexa Wishlist for WooCommerce
  * Description:       A mobile-first, cache-safe wishlist for WooCommerce: one-tap save, guest persistence, silent account merge, a beautiful wishlist page, and effortless sharing.
- * Version:           1.1.2
+ * Version:           1.1.3
  * Requires at least: 6.2
  * Requires PHP:      8.2
  * Requires Plugins:  woocommerce
@@ -33,7 +33,7 @@ if ( version_compare( PHP_VERSION, '8.2', '<' ) ) {
 	return;
 }
 
-define( 'FLEXA_WISHLIST_VERSION', '1.1.2' );
+define( 'FLEXA_WISHLIST_VERSION', '1.1.3' );
 define( 'FLEXA_WISHLIST_FILE', __FILE__ );
 define( 'FLEXA_WISHLIST_PATH', plugin_dir_path( __FILE__ ) );
 define( 'FLEXA_WISHLIST_URL', plugin_dir_url( __FILE__ ) );
@@ -63,6 +63,25 @@ spl_autoload_register(
 
 register_activation_hook( __FILE__, [ \Flexa\Wishlist\Install\Activator::class, 'activate' ] );
 register_deactivation_hook( __FILE__, [ \Flexa\Wishlist\Install\Deactivator::class, 'deactivate' ] );
+
+// Load the bundled translations (i18n/languages). A WordPress.org language
+// pack in wp-content/languages/plugins, when installed, is left for WordPress
+// to load instead. load_textdomain() rather than load_plugin_textdomain(),
+// which Plugin Check flags on WordPress.org.
+add_action(
+	'init',
+	static function (): void {
+		$locale = determine_locale();
+		if ( is_readable( WP_LANG_DIR . '/plugins/' . FLEXA_WISHLIST_TEXT_DOMAIN . '-' . $locale . '.mo' ) ) {
+			return;
+		}
+		$mofile = FLEXA_WISHLIST_PATH . 'i18n/languages/' . FLEXA_WISHLIST_TEXT_DOMAIN . '-' . $locale . '.mo';
+		if ( is_readable( $mofile ) ) {
+			load_textdomain( FLEXA_WISHLIST_TEXT_DOMAIN, $mofile );
+		}
+	},
+	1
+);
 
 add_action(
 	'plugins_loaded',

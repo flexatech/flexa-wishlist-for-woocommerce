@@ -21,6 +21,27 @@ final class Enqueue {
 
 	public function register(): void {
 		add_action( 'admin_enqueue_scripts', [ $this, 'enqueue_admin' ] );
+		add_filter( 'load_script_translation_file', [ $this, 'translation_file' ], 10, 3 );
+	}
+
+	/**
+	 * The bundle's file name carries a build hash, so the md5 WordPress derives
+	 * from it changes on every build. Point the admin script at the bundled
+	 * JSON named after the stable path "assets/dist/main.js" instead.
+	 *
+	 * @param string|false $file   Translation file WordPress would load.
+	 * @param string       $handle Script handle.
+	 * @param string       $domain Text domain.
+	 * @return string|false
+	 */
+	public function translation_file( $file, $handle, $domain ) {
+		if ( self::HANDLE !== $handle || FLEXA_WISHLIST_TEXT_DOMAIN !== $domain ) {
+			return $file;
+		}
+
+		$fixed = FLEXA_WISHLIST_PATH . 'i18n/languages/' . $domain . '-' . determine_locale() . '-' . md5( 'assets/dist/main.js' ) . '.json';
+
+		return is_readable( $fixed ) ? $fixed : $file;
 	}
 
 	public function enqueue_admin( string $hook_suffix ): void {

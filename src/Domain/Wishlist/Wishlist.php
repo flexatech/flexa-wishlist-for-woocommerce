@@ -34,7 +34,7 @@ final class Wishlist {
 			guest_token_hash: isset( $row['guest_token_hash'] ) && '' !== (string) $row['guest_token_hash']
 				? (string) $row['guest_token_hash']
 				: null,
-			name:             (string) ( $row['name'] ?? '' ),
+			name:             self::shown_name( (string) ( $row['name'] ?? '' ), (bool) ( $row['is_default'] ?? false ) ),
 			is_default:       (bool) ( $row['is_default'] ?? false ),
 			visibility:       (string) ( $row['visibility'] ?? 'private' ),
 			share_slug:       isset( $row['share_slug'] ) && '' !== (string) $row['share_slug']
@@ -44,6 +44,18 @@ final class Wishlist {
 			updated_at:       (string) ( $row['updated_at'] ?? '' ),
 			count:            (int) ( $row['count'] ?? 0 ),
 		);
+	}
+
+	/**
+	 * A default list still saved under the English default name shows in the
+	 * site language; a name the shopper gave it is kept as it is.
+	 */
+	private static function shown_name( string $name, bool $is_default ): string {
+		if ( $is_default && 'Favorites' === $name && did_action( 'init' ) ) {
+			return __( 'Favorites', 'flexa-wishlist-for-woocommerce' );
+		}
+
+		return $name;
 	}
 
 	/**
