@@ -249,7 +249,7 @@
 		if (item.ghost || !item.product) {
 			li.classList.add('fw-card--ghost');
 			li.innerHTML = '<div class="fw-card__body"><p class="fw-card__title">' + esc(item.name) +
-				'</p></div><button type="button" class="fw-card__remove" data-fw-remove="' + item.id + '">&times;</button>';
+				'</p></div><button type="button" class="fw-card__remove" data-fw-remove="' + item.id + '" aria-label="' + esc(t('remove')) + '">&times;</button>';
 			return li;
 		}
 

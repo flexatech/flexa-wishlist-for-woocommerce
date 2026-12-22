@@ -39,7 +39,7 @@ final class Blocks {
 		);
 
 		if ( function_exists( 'wp_set_script_translations' ) ) {
-			wp_set_script_translations( self::EDITOR_HANDLE, 'flexa-wishlist-for-woocommerce' );
+			wp_set_script_translations( self::EDITOR_HANDLE, 'flexa-wishlist-for-woocommerce', FLEXA_WISHLIST_PATH . 'i18n/languages' );
 		}
 
 		register_block_type(

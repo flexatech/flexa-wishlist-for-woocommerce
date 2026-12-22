@@ -1,0 +1,882 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: flexa-wishlist-for-woocommerce\n"
+"PO-Revision-Date: 2026-12-17 01:14+0000\n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: flexa-wishlist-for-woocommerce\n"
+
+#: assets/blocks/editor.js src/Admin/AdminMenu.php:38
+msgid "Wishlist"
+msgstr "Danh sách yêu thích"
+
+#: assets/blocks/editor.js src/Integration/Blocks.php:49
+msgid "The full wishlist page."
+msgstr "Trang danh sách yêu thích đầy đủ."
+
+#: assets/blocks/editor.js assets/blocks/editor.js
+msgid "Layout"
+msgstr "Bố cục"
+
+#: assets/blocks/editor.js src/Integration/Elementor/PageWidget.php:57
+msgid "Site default"
+msgstr "Mặc định của trang web"
+
+#: assets/blocks/editor.js src/Integration/Elementor/PageWidget.php:58
+msgid "Grid"
+msgstr "Lưới"
+
+#: assets/blocks/editor.js src/Integration/Elementor/PageWidget.php:59
+msgid "List"
+msgstr "Danh sách"
+
+#: assets/blocks/editor.js assets/blocks/editor.js
+msgid "Wishlist Button"
+msgstr "Nút yêu thích"
+
+#: assets/blocks/editor.js src/Integration/Blocks.php:71
+msgid "A save-to-wishlist toggle for a product."
+msgstr "Nút bật/tắt lưu sản phẩm vào danh sách yêu thích."
+
+#: assets/blocks/editor.js src/Integration/Privacy.php:78
+msgid "Product"
+msgstr "Sản phẩm"
+
+#: assets/blocks/editor.js src/Integration/Elementor/ButtonWidget.php:54
+msgid "Product ID"
+msgstr "ID sản phẩm"
+
+#: assets/blocks/editor.js src/Integration/Elementor/ButtonWidget.php:58
+msgid "Leave 0 to use the current product."
+msgstr "Nhập 0 để dùng sản phẩm hiện tại."
+
+#: assets/blocks/editor.js
+msgid "Shows the toggle for the selected product on the front end."
+msgstr "Hiển thị nút bật/tắt cho sản phẩm đã chọn ở trang ngoài."
+
+#: assets/blocks/editor.js
+msgid "Shows the save-to-wishlist toggle for the current product on the front end."
+msgstr "Hiển thị nút lưu vào danh sách yêu thích cho sản phẩm hiện tại ở trang ngoài."
+
+#: assets/blocks/editor.js src/Integration/Blocks.php:89
+msgid "Wishlist Counter"
+msgstr "Bộ đếm yêu thích"
+
+#: assets/blocks/editor.js src/Integration/Blocks.php:90
+msgid "A link to the wishlist with a saved-count badge."
+msgstr "Liên kết đến danh sách yêu thích kèm huy hiệu số mục đã lưu."
+
+#: flexa-wishlist-for-woocommerce.php:29
+msgid "Flexa Wishlist requires PHP 8.2 or higher. The plugin has been disabled."
+msgstr "Flexa Wishlist cần PHP 8.2 trở lên. Plugin đã bị tắt."
+
+#: flexa-wishlist-for-woocommerce.php:80
+msgid "Flexa Wishlist requires WooCommerce to be installed and active."
+msgstr "Flexa Wishlist cần cài đặt và kích hoạt WooCommerce."
+
+#: src/Admin/AdminMenu.php:29
+msgid "Settings"
+msgstr "Cài đặt"
+
+#: src/Admin/AdminMenu.php:37 views/admin-app.php:13
+msgid "Flexa Wishlist"
+msgstr "Flexa Wishlist"
+
+#: src/Domain/Product/ProductHydrator.php:41
+msgid "This product is no longer available"
+msgstr "Sản phẩm này không còn bán"
+
+#: src/Domain/Wishlist/WishlistRepository.php:113
+#: src/Domain/Wishlist/WishlistRepository.php:133
+msgid "Favorites"
+msgstr "Yêu thích"
+
+#: src/Frontend/Assets.php:124 src/Rest/ItemsController.php:126
+msgid "Saved to your wishlist."
+msgstr "Đã lưu vào danh sách yêu thích."
+
+#: src/Frontend/Assets.php:125 src/Rest/ItemsController.php:214
+msgid "Removed from your wishlist."
+msgstr "Đã xóa khỏi danh sách yêu thích."
+
+#: src/Frontend/Assets.php:126
+msgid "Undo"
+msgstr "Hoàn tác"
+
+#: src/Frontend/Assets.php:127
+msgid "Retry"
+msgstr "Thử lại"
+
+#: src/Frontend/Assets.php:128
+msgid "Something went wrong. Please try again."
+msgstr "Đã có lỗi xảy ra. Vui lòng thử lại."
+
+#: src/Frontend/Assets.php:129 src/Frontend/CounterRenderer.php:24
+msgid "View wishlist"
+msgstr "Xem danh sách yêu thích"
+
+#: src/Frontend/Assets.php:130
+msgid "Add to cart"
+msgstr "Thêm vào giỏ hàng"
+
+#: src/Frontend/Assets.php:131
+msgid "Select options"
+msgstr "Chọn tùy chọn"
+
+#: src/Frontend/Assets.php:132
+msgid "Remove"
+msgstr "Xóa"
+
+#: src/Frontend/Assets.php:133
+msgid "Out of stock"
+msgstr "Hết hàng"
+
+#: src/Frontend/Assets.php:134 src/Rest/CartController.php:98
+msgid "Added to cart."
+msgstr "Đã thêm vào giỏ hàng."
+
+#: src/Frontend/Assets.php:135
+msgid "View cart"
+msgstr "Xem giỏ hàng"
+
+#: src/Frontend/Assets.php:136 src/Frontend/PageRenderer.php:58
+msgid "Add all to cart"
+msgstr "Thêm tất cả vào giỏ hàng"
+
+#: src/Frontend/Assets.php:137
+msgid "Adding…"
+msgstr "Đang thêm…"
+
+#: src/Frontend/Assets.php:138
+msgid "Some items could not be added."
+msgstr "Không thêm được một số sản phẩm."
+
+#: src/Frontend/Assets.php:139
+msgid "Share your wishlist"
+msgstr "Chia sẻ danh sách yêu thích"
+
+#: src/Frontend/Assets.php:140
+msgid "Copy link"
+msgstr "Sao chép liên kết"
+
+#: src/Frontend/Assets.php:141
+msgid "Link copied to clipboard."
+msgstr "Đã sao chép liên kết."
+
+#: src/Frontend/Assets.php:142
+msgid "Share via…"
+msgstr "Chia sẻ qua…"
+
+#: src/Frontend/Assets.php:143
+msgid "Email"
+msgstr "Email"
+
+#: src/Frontend/Assets.php:144
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+#: src/Frontend/Assets.php:145
+msgid "X"
+msgstr "X"
+
+#: src/Frontend/Assets.php:146
+msgid "Facebook"
+msgstr "Facebook"
+
+#: src/Frontend/Assets.php:147
+msgid "Pinterest"
+msgstr "Pinterest"
+
+#: src/Frontend/PageRenderer.php:34
+msgid "Loading your wishlist…"
+msgstr "Đang tải danh sách yêu thích…"
+
+#: src/Frontend/PageRenderer.php:42
+msgid "Your wishlist is empty"
+msgstr "Danh sách yêu thích đang trống"
+
+#: src/Frontend/PageRenderer.php:43
+msgid "Save items you love by tapping the heart. They’ll show up here."
+msgstr "Chạm vào biểu tượng trái tim để lưu sản phẩm bạn thích. Chúng sẽ hiện ở đây."
+
+#: src/Frontend/PageRenderer.php:44
+msgid "Start shopping"
+msgstr "Bắt đầu mua sắm"
+
+#: src/Frontend/PageRenderer.php:53
+msgid "Share"
+msgstr "Chia sẻ"
+
+#: src/Frontend/PageRenderer.php:67
+msgid "Load more"
+msgstr "Xem thêm"
+
+#: src/Frontend/PageRenderer.php:71
+msgid "Your wishlist requires JavaScript to display."
+msgstr "Cần bật JavaScript để hiển thị danh sách yêu thích."
+
+#: src/Frontend/ShareView.php:54
+msgid "This wishlist has no items yet."
+msgstr "Danh sách yêu thích này chưa có sản phẩm nào."
+
+#: src/Frontend/ShareView.php:58
+msgid "Save all to my wishlist"
+msgstr "Lưu tất cả vào danh sách yêu thích"
+
+#: src/Frontend/ShareView.php:84
+msgid "This wishlist isn't available"
+msgstr "Không xem được danh sách yêu thích này"
+
+#: src/Frontend/ShareView.php:85
+msgid "The link may have been changed or the list made private."
+msgstr "Liên kết có thể đã thay đổi hoặc danh sách đã chuyển sang riêng tư."
+
+#: src/Frontend/ShareView.php:86
+msgid "Continue shopping"
+msgstr "Tiếp tục mua sắm"
+
+#: src/Frontend/ShareView.php:99
+msgid "%1$s at %2$s"
+msgstr "%1$s tại %2$s"
+
+#: src/Frontend/ShareView.php:154 src/Frontend/ShareView.php:159
+msgid "A customer's wishlist"
+msgstr "Danh sách yêu thích của khách hàng"
+
+#: src/Frontend/ShareView.php:162
+msgid "%s's wishlist"
+msgstr "Danh sách yêu thích của %s"
+
+#: src/Integration/Elementor/ButtonWidget.php:48
+msgid "Button"
+msgstr "Nút"
+
+#: src/Integration/Privacy.php:34 src/Integration/Privacy.php:46
+msgid "Wishlists"
+msgstr "Danh sách yêu thích"
+
+#: src/Integration/Privacy.php:82
+msgid "Saved on"
+msgstr "Ngày lưu"
+
+#: src/Rest/BaseRestController.php:66
+msgid "Your session expired. Please refresh and try again."
+msgstr "Phiên làm việc đã hết hạn. Vui lòng tải lại trang và thử lại."
+
+#: src/Rest/BaseRestController.php:76
+msgid "You do not have permission to view this."
+msgstr "Bạn không có quyền xem mục này."
+
+#: src/Rest/BaseRestController.php:84
+msgid "You do not have permission to change settings."
+msgstr "Bạn không có quyền thay đổi cài đặt."
+
+#: src/Rest/CartController.php:72 src/Rest/ItemsController.php:191
+msgid "Item not found."
+msgstr "Không tìm thấy sản phẩm."
+
+#: src/Rest/CartController.php:111 src/Rest/ListsController.php:83
+msgid "Wishlist not found."
+msgstr "Không tìm thấy danh sách yêu thích."
+
+#: src/Rest/CartController.php:126
+msgid "Your wishlist is empty."
+msgstr "Danh sách yêu thích đang trống."
+
+#: src/Rest/CartController.php:161
+msgid "Added %d item to your cart."
+msgid_plural "Added %d items to your cart."
+msgstr[0] "Đã thêm %d sản phẩm vào giỏ hàng."
+
+#: src/Rest/CartController.php:163
+msgid "No items could be added to the cart."
+msgstr "Không thêm được sản phẩm nào vào giỏ hàng."
+
+#: src/Rest/CartController.php:184
+msgid "This item is out of stock."
+msgstr "Sản phẩm này đã hết hàng."
+
+#: src/Rest/CartController.php:186
+msgid "Choose the options for this item on its product page first."
+msgstr "Hãy chọn tùy chọn cho sản phẩm này trên trang sản phẩm trước."
+
+#: src/Rest/CartController.php:188
+msgid "This item is no longer available."
+msgstr "Sản phẩm này không còn bán."
+
+#: src/Rest/CartController.php:190
+msgid "This item could not be added to the cart."
+msgstr "Không thể thêm sản phẩm này vào giỏ hàng."
+
+#: src/Rest/ItemsController.php:118 src/Rest/ItemsController.php:170
+msgid "That product could not be saved."
+msgstr "Không thể lưu sản phẩm đó."
+
+#: src/Rest/ItemsController.php:230
+msgid "Could not restore the item."
+msgstr "Không thể khôi phục sản phẩm."
+
+#: src/Rest/ListsController.php:111
+msgid "Please give the list a name."
+msgstr "Vui lòng đặt tên cho danh sách."
+
+#: src/Rest/ListsController.php:126
+msgid "List created."
+msgstr "Đã tạo danh sách."
+
+#: src/Rest/ListsController.php:163
+msgid "The default list cannot be deleted."
+msgstr "Không thể xóa danh sách mặc định."
+
+#: src/Rest/ListsController.php:179
+msgid "List deleted."
+msgstr "Đã xóa danh sách."
+
+#: src/Rest/SettingsController.php:66
+msgid "Settings saved."
+msgstr "Đã lưu cài đặt."
+
+#: src/Rest/SettingsController.php:72
+msgid "All wishlist data was removed."
+msgstr "Đã xóa toàn bộ dữ liệu danh sách yêu thích."
+
+#: src/Rest/ShareController.php:61
+msgid "Sharing is disabled."
+msgstr "Tính năng chia sẻ đang tắt."
+
+#: src/Rest/ShareController.php:89
+msgid "Share link ready."
+msgstr "Liên kết chia sẻ đã sẵn sàng."
+
+#: src/Rest/ShareController.php:101 src/Rest/ShareController.php:124
+msgid "This wishlist isn't available."
+msgstr "Không xem được danh sách yêu thích này."
+
+#: src/Rest/ShareController.php:131
+msgid "Could not save these items."
+msgstr "Không thể lưu các sản phẩm này."
+
+#: src/Rest/ShareController.php:159
+msgid "%d item saved to your wishlist."
+msgid_plural "%d items saved to your wishlist."
+msgstr[0] "Đã lưu %d sản phẩm vào danh sách yêu thích."
+
+#: src/Rest/ShareController.php:175 src/Rest/ShareController.php:183
+msgid "A customer"
+msgstr "Một khách hàng"
+
+#: src/Support/Settings.php:59
+msgid "Add to Wishlist"
+msgstr "Thêm vào yêu thích"
+
+#: src/Support/Settings.php:60
+msgid "In Wishlist"
+msgstr "Đã yêu thích"
+
+#: apps/admin/src/App.tsx:9
+#: apps/admin/src/features/dashboard/DashboardPage.tsx:38
+msgid "Dashboard"
+msgstr "Bảng điều khiển"
+
+#: apps/admin/src/features/dashboard/DashboardPage.tsx:28
+#: apps/admin/src/features/settings/SettingsPage.tsx:247
+msgid "for WooCommerce"
+msgstr "cho WooCommerce"
+
+#: apps/admin/src/features/dashboard/DashboardPage.tsx:41
+msgid "A quick pulse on how shoppers are using their wishlists."
+msgstr "Tổng quan nhanh về cách khách hàng dùng danh sách yêu thích."
+
+#: apps/admin/src/features/dashboard/DashboardPage.tsx:51
+msgid "Loading dashboard…"
+msgstr "Đang tải bảng điều khiển…"
+
+#: apps/admin/src/features/dashboard/DashboardPage.tsx:57
+msgid "Failed to load the dashboard:"
+msgstr "Không tải được bảng điều khiển:"
+
+#: apps/admin/src/features/dashboard/DashboardPage.tsx:67
+msgid "Wishlist items"
+msgstr "Sản phẩm yêu thích"
+
+#: apps/admin/src/features/dashboard/DashboardPage.tsx:72
+msgid "Lists"
+msgstr "Danh sách"
+
+#: apps/admin/src/features/dashboard/DashboardPage.tsx:77
+msgid "Active wishlists"
+msgstr "Danh sách đang hoạt động"
+
+#: apps/admin/src/features/dashboard/DashboardPage.tsx:82
+#: apps/admin/src/features/settings/SettingsPage.tsx:368
+msgid "Guest wishlists"
+msgstr "Danh sách của khách vãng lai"
+
+#: apps/admin/src/features/dashboard/DashboardPage.tsx:130
+msgid "Most wishlisted products"
+msgstr "Sản phẩm được yêu thích nhiều nhất"
+
+#: apps/admin/src/features/dashboard/DashboardPage.tsx:133
+msgid "The products shoppers save the most."
+msgstr "Những sản phẩm được khách hàng lưu nhiều nhất."
+
+#: apps/admin/src/features/dashboard/DashboardPage.tsx:140
+msgid "No products have been wishlisted yet."
+msgstr "Chưa có sản phẩm nào được thêm vào danh sách yêu thích."
+
+#: apps/admin/src/features/dashboard/DashboardPage.tsx:156
+msgid "%d saves"
+msgstr "%d lượt lưu"
+
+#: apps/admin/src/features/settings/DangerZone.tsx:43
+msgid "All wishlist data and settings were reset."
+msgstr "Đã đặt lại toàn bộ dữ liệu và cài đặt danh sách yêu thích."
+
+#: apps/admin/src/features/settings/DangerZone.tsx:46
+msgid "Reset failed."
+msgstr "Đặt lại thất bại."
+
+#: apps/admin/src/features/settings/DangerZone.tsx:60
+msgid "Danger zone"
+msgstr "Vùng nguy hiểm"
+
+#: apps/admin/src/features/settings/DangerZone.tsx:63
+msgid "Delete every wishlist, list, and saved item, and restore all settings to their defaults. This cannot be undone."
+msgstr "Xóa mọi danh sách yêu thích, danh sách và sản phẩm đã lưu, đồng thời khôi phục mọi cài đặt về mặc định. Không thể hoàn tác thao tác này."
+
+#: apps/admin/src/features/settings/DangerZone.tsx:71
+msgid "Reset everything…"
+msgstr "Đặt lại tất cả…"
+
+#: apps/admin/src/features/settings/DangerZone.tsx:77
+msgid "Reset Flexa Wishlist?"
+msgstr "Đặt lại Flexa Wishlist?"
+
+#: apps/admin/src/features/settings/DangerZone.tsx:79
+msgid "This deletes all wishlists, lists, and saved items, and wipes every setting back to its default. This cannot be undone."
+msgstr "Thao tác này xóa mọi danh sách yêu thích, danh sách và sản phẩm đã lưu, đồng thời đưa mọi cài đặt về mặc định. Không thể hoàn tác thao tác này."
+
+#: apps/admin/src/features/settings/DangerZone.tsx:87
+msgid "Type"
+msgstr "Nhập"
+
+#: apps/admin/src/features/settings/DangerZone.tsx:91
+msgid "to confirm"
+msgstr "để xác nhận"
+
+#: apps/admin/src/features/settings/DangerZone.tsx:113
+msgid "Cancel"
+msgstr "Hủy"
+
+#: apps/admin/src/features/settings/DangerZone.tsx:124
+msgid "Resetting…"
+msgstr "Đang đặt lại…"
+
+#: apps/admin/src/features/settings/DangerZone.tsx:125
+msgid "Reset everything"
+msgstr "Đặt lại tất cả"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:61
+#: apps/admin/src/features/settings/SettingsPage.tsx:64
+msgid "General"
+msgstr "Chung"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:62
+msgid "Core wishlist behavior"
+msgstr "Hoạt động cơ bản của danh sách yêu thích"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:65
+msgid "Turn the wishlist on and tune how it stores data."
+msgstr "Bật danh sách yêu thích và điều chỉnh cách lưu dữ liệu."
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:69
+#: apps/admin/src/features/settings/SettingsPage.tsx:72
+msgid "Appearance"
+msgstr "Giao diện"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:70
+msgid "Look & feel"
+msgstr "Giao diện & phong cách"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:73
+msgid "Match the wishlist to your store's design."
+msgstr "Làm cho danh sách yêu thích khớp với thiết kế cửa hàng của bạn."
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:78
+msgid "Add-to-wishlist button"
+msgstr "Nút thêm vào yêu thích"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:81
+msgid "Where the button appears and what it says."
+msgstr "Vị trí hiển thị và nội dung của nút."
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:85
+#: apps/admin/src/features/settings/SettingsPage.tsx:88
+msgid "Wishlist Page"
+msgstr "Trang yêu thích"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:86
+msgid "The saved-items page"
+msgstr "Trang sản phẩm đã lưu"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:89
+msgid "How saved products are laid out and what they show."
+msgstr "Cách bố trí sản phẩm đã lưu và thông tin được hiển thị."
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:93
+#: apps/admin/src/features/settings/SettingsPage.tsx:96
+msgid "Sharing"
+msgstr "Chia sẻ"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:94
+msgid "Public & shared lists"
+msgstr "Danh sách công khai & được chia sẻ"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:97
+msgid "Let shoppers share their wishlists with others."
+msgstr "Cho phép khách hàng chia sẻ danh sách yêu thích với người khác."
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:101
+#: apps/admin/src/features/settings/SettingsPage.tsx:104
+msgid "Counter"
+msgstr "Bộ đếm"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:102
+msgid "Header count badge"
+msgstr "Huy hiệu số lượng ở đầu trang"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:105
+msgid "Show a live wishlist count in your site header."
+msgstr "Hiển thị số lượng yêu thích theo thời gian thực ở đầu trang."
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:109
+#: apps/admin/src/features/settings/SettingsPage.tsx:112
+msgid "Advanced"
+msgstr "Nâng cao"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:110
+msgid "Behavior & cleanup"
+msgstr "Hoạt động & dọn dẹp"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:113
+msgid "Fine-grained behavior and data-cleanup options."
+msgstr "Tùy chọn chi tiết về hoạt động và dọn dẹp dữ liệu."
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:117
+#: apps/admin/src/features/settings/SettingsPage.tsx:120
+msgid "Danger Zone"
+msgstr "Vùng nguy hiểm"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:118
+msgid "Destructive actions"
+msgstr "Thao tác không thể hoàn tác"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:121
+msgid "Reset everything back to a clean slate."
+msgstr "Đặt lại mọi thứ về trạng thái ban đầu."
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:126
+msgid "Flexa"
+msgstr "Flexa"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:127
+msgid "Minimal"
+msgstr "Tối giản"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:128
+msgid "Classic"
+msgstr "Cổ điển"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:129
+msgid "Custom"
+msgstr "Tùy chỉnh"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:132
+msgid "Heart"
+msgstr "Trái tim"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:133
+msgid "Star"
+msgstr "Ngôi sao"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:134
+msgid "Bookmark"
+msgstr "Dấu trang"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:137
+msgid "None"
+msgstr "Không"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:138
+msgid "Small"
+msgstr "Nhỏ"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:139
+msgid "Medium"
+msgstr "Vừa"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:140
+msgid "Large"
+msgstr "Lớn"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:141
+msgid "Full"
+msgstr "Tròn"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:144
+msgid "On the image"
+msgstr "Trên hình ảnh"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:145
+#: apps/admin/src/features/settings/SettingsPage.tsx:149
+msgid "After add-to-cart"
+msgstr "Sau nút thêm vào giỏ hàng"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:146
+#: apps/admin/src/features/settings/SettingsPage.tsx:152
+msgid "Don't show"
+msgstr "Không hiển thị"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:150
+msgid "Before add-to-cart"
+msgstr "Trước nút thêm vào giỏ hàng"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:151
+msgid "After the summary"
+msgstr "Sau phần tóm tắt"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:198
+msgid "Loading settings…"
+msgstr "Đang tải cài đặt…"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:205
+msgid "Failed to load settings:"
+msgstr "Không tải được cài đặt:"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:221
+msgid "Save failed."
+msgstr "Lưu thất bại."
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:260
+msgid "Configure how the wishlist looks and behaves across your store."
+msgstr "Thiết lập giao diện và cách hoạt động của danh sách yêu thích trên toàn cửa hàng."
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:273
+msgid "Save failed:"
+msgstr "Lưu thất bại:"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:283
+msgid "Saving…"
+msgstr "Đang lưu…"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:283
+msgid "Save Settings"
+msgstr "Lưu cài đặt"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:355
+msgid "Enable wishlist"
+msgstr "Bật danh sách yêu thích"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:356
+msgid "Turn the wishlist feature on across your store."
+msgstr "Bật tính năng danh sách yêu thích trên toàn cửa hàng."
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:369
+msgid "Let logged-out visitors save products too."
+msgstr "Cho phép cả khách chưa đăng nhập lưu sản phẩm."
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:382
+msgid "Retention (days)"
+msgstr "Thời gian lưu giữ (ngày)"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:383
+msgid "How long a guest wishlist is kept before cleanup."
+msgstr "Thời gian giữ danh sách yêu thích của khách vãng lai trước khi dọn dẹp."
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:402
+msgid "Default list name"
+msgstr "Tên danh sách mặc định"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:403
+msgid "The name given to a shopper's first wishlist."
+msgstr "Tên đặt cho danh sách yêu thích đầu tiên của khách hàng."
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:427
+msgid "Preset"
+msgstr "Mẫu thiết lập sẵn"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:428
+msgid "A starting style for the wishlist UI."
+msgstr "Kiểu khởi đầu cho giao diện danh sách yêu thích."
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:442
+#: apps/admin/src/features/settings/SettingsPage.tsx:449
+msgid "Accent color"
+msgstr "Màu nhấn"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:443
+msgid "Leave empty to inherit your theme's color."
+msgstr "Để trống để dùng màu của giao diện."
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:462
+msgid "Inherit from theme"
+msgstr "Theo giao diện"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:471
+msgid "Icon"
+msgstr "Biểu tượng"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:472
+msgid "The icon used for the wishlist button."
+msgstr "Biểu tượng dùng cho nút yêu thích."
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:488
+msgid "Corner radius"
+msgstr "Bo góc"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:489
+msgid "Roundness of buttons and cards."
+msgstr "Độ bo tròn của nút và thẻ."
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:512
+msgid "Position in product loop"
+msgstr "Vị trí trong danh sách sản phẩm"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:513
+msgid "Where the button shows on shop/category listings."
+msgstr "Vị trí hiển thị nút trên trang cửa hàng/danh mục."
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:530
+msgid "Position on product page"
+msgstr "Vị trí trên trang sản phẩm"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:531
+msgid "Where the button shows on a single product."
+msgstr "Vị trí hiển thị nút trên trang chi tiết sản phẩm."
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:550
+msgid "Add label"
+msgstr "Nhãn thêm"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:551
+msgid "Text shown before a product is saved."
+msgstr "Văn bản hiển thị trước khi sản phẩm được lưu."
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:565
+msgid "Added label"
+msgstr "Nhãn đã thêm"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:566
+msgid "Text shown once a product is saved."
+msgstr "Văn bản hiển thị sau khi sản phẩm đã được lưu."
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:588
+msgid "Show saved products as a grid or a list."
+msgstr "Hiển thị sản phẩm đã lưu dạng lưới hoặc danh sách."
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:603
+msgid "Items per page"
+msgstr "Số sản phẩm mỗi trang"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:604
+msgid "How many saved products to show per page."
+msgstr "Số sản phẩm đã lưu hiển thị trên mỗi trang."
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:621
+msgid "Show price"
+msgstr "Hiển thị giá"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:622
+msgid "Display each product's price on the page."
+msgstr "Hiển thị giá của từng sản phẩm trên trang."
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:635
+msgid "Show stock"
+msgstr "Hiển thị tồn kho"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:636
+msgid "Display each product's stock status."
+msgstr "Hiển thị trạng thái còn hàng của từng sản phẩm."
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:649
+msgid "Add-to-cart button"
+msgstr "Nút thêm vào giỏ hàng"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:650
+msgid "Let shoppers add a saved product straight to cart."
+msgstr "Cho phép khách hàng thêm sản phẩm đã lưu thẳng vào giỏ hàng."
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:686
+msgid "Enable sharing"
+msgstr "Bật chia sẻ"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:687
+msgid "Let shoppers share their wishlists via a link."
+msgstr "Cho phép khách hàng chia sẻ danh sách yêu thích qua liên kết."
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:697
+msgid "Channels"
+msgstr "Kênh chia sẻ"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:700
+msgid "Which share destinations to offer."
+msgstr "Các nơi chia sẻ được cung cấp."
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:729
+msgid "Show owner name"
+msgstr "Hiển thị tên chủ sở hữu"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:730
+msgid "Display the shopper's name on a shared list."
+msgstr "Hiển thị tên khách hàng trên danh sách được chia sẻ."
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:743
+msgid "Allow search indexing"
+msgstr "Cho phép lập chỉ mục tìm kiếm"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:744
+msgid "Let search engines index public shared lists."
+msgstr "Cho phép công cụ tìm kiếm lập chỉ mục các danh sách chia sẻ công khai."
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:763
+msgid "Auto-inject counter"
+msgstr "Tự động chèn bộ đếm"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:764
+msgid "Automatically add a wishlist count badge to your site header."
+msgstr "Tự động thêm huy hiệu số lượng yêu thích vào đầu trang."
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:784
+msgid "Remove after add-to-cart"
+msgstr "Xóa sau khi thêm vào giỏ hàng"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:785
+msgid "Take a product off the wishlist once it's added to cart."
+msgstr "Xóa sản phẩm khỏi danh sách yêu thích sau khi đã thêm vào giỏ hàng."
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:797
+msgid "Show quantity"
+msgstr "Hiển thị số lượng"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:798
+msgid "Let shoppers set a quantity on the wishlist page."
+msgstr "Cho phép khách hàng chọn số lượng trên trang yêu thích."
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:811
+msgid "Load scripts on all pages"
+msgstr "Tải script trên mọi trang"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:812
+msgid "Enqueue the wishlist assets everywhere, not just product pages."
+msgstr "Tải tài nguyên danh sách yêu thích ở mọi nơi, không chỉ trên trang sản phẩm."
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:827
+msgid "Delete data on uninstall"
+msgstr "Xóa dữ liệu khi gỡ cài đặt"
+
+#: apps/admin/src/features/settings/SettingsPage.tsx:828
+msgid "Wipe all wishlist data when the plugin is deleted."
+msgstr "Xóa toàn bộ dữ liệu danh sách yêu thích khi plugin bị xóa."

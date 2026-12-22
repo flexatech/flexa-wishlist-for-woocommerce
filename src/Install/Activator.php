@@ -53,7 +53,7 @@ final class Activator {
 
 		if ( $page_id > 0 ) {
 			$settings['general']['page_id'] = $page_id;
-			update_option( Settings::OPTION_KEY, $settings );
+			update_option( Settings::OPTION_KEY, Settings::for_storage( $settings ) );
 		}
 	}
 }

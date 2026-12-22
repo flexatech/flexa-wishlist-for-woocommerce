@@ -113,7 +113,7 @@ final class ListsController extends BaseRestController {
 
 		$lists = new WishlistRepository();
 		// Ensure a default exists first so the new list is non-default.
-		$lists->default_for_owner( $owner, true, (string) Settings::get( 'general', 'default_list_name' ) );
+		$lists->default_for_owner( $owner, true, (string) Settings::stored( 'general', 'default_list_name' ) );
 		$id = $lists->create(
 			[
 				'owner_user_id'    => $owner->user_id,
